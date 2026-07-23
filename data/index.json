@@ -1,0 +1,56 @@
+[
+  {
+    "id": "3d-games",
+    "label": "3D & Games",
+    "count": 2,
+    "withPrompt": 2
+  },
+  {
+    "id": "animations-loaders",
+    "label": "Animations & Loaders",
+    "count": 12,
+    "withPrompt": 12
+  },
+  {
+    "id": "components-ui",
+    "label": "UI Components",
+    "count": 15,
+    "withPrompt": 15
+  },
+  {
+    "id": "hero-sections",
+    "label": "Hero Sections",
+    "count": 41,
+    "withPrompt": 41
+  },
+  {
+    "id": "landing-pages",
+    "label": "Landing Pages",
+    "count": 98,
+    "withPrompt": 98
+  },
+  {
+    "id": "portfolios",
+    "label": "Portfolios",
+    "count": 14,
+    "withPrompt": 14
+  },
+  {
+    "id": "shaders",
+    "label": "Shaders",
+    "count": 84,
+    "withPrompt": 84
+  },
+  {
+    "id": "templates",
+    "label": "Templates",
+    "count": 250,
+    "withPrompt": 242
+  },
+  {
+    "id": "ui-design",
+    "label": "UI Design Systems",
+    "count": 34,
+    "withPrompt": 34
+  }
+]
